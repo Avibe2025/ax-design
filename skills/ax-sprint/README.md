@@ -17,27 +17,25 @@ If the idea doesn't need AI, it says so and helps you build the simple version.
 
 ## How to start
 
-The whole skill is one file: [`SKILL.md`](SKILL.md).
+The whole skill is one file: [`SKILL.md`](SKILL.md). Link to the file:
 
-### Claude Code (or another coding agent that reads skills)
+```
+https://raw.githubusercontent.com/Avibe2025/ax-design/main/skills/ax-sprint/SKILL.md
+```
 
-1. In your project, make the folder `.claude/skills/ax-sprint/` and put `SKILL.md` in it.
-2. Start a session in your project and type `/ax-sprint`, or "Let's use AX Sprint on my idea".
-3. It saves each step into an `ax-sprint/` folder in your project.
+1. **Get the skill.** Copy the link above, or download `SKILL.md` (open it and use the download button).
+2. **Open your tool.**
+   - **Claude Code:** paste the link and say "install this skill". It saves it to `.claude/skills/ax-sprint/`.
+   - **ChatGPT, Claude or Gemini:** open a new chat and attach `SKILL.md`.
+3. **Start.** Type `Start AX Sprint.` It asks one step at a time.
 
-### Claude app (claude.ai or desktop)
+In Claude Code it saves each step as a file in an `ax-sprint/` folder in your project. In a chat app it shows each file at the end of its step for you to copy.
 
-1. Zip the `ax-sprint` folder (with `SKILL.md` inside).
-2. Upload the zip in the app's skills settings, and turn it on.
-3. In a new chat: "Let's use AX Sprint on my idea."
+### Other ways
 
-The app shows each file at the end of its step for you to copy.
-
-### ChatGPT, Gemini or any other chat
-
-1. Open a new chat.
-2. Paste the whole `SKILL.md`, then on a new line: `Start AX Sprint.`
-3. It shows each file at the end of its step for you to copy.
+- **Claude Code, by hand:** make the folder `.claude/skills/ax-sprint/`, put `SKILL.md` in it, and type `/ax-sprint`.
+- **Claude app, as a skill:** zip the `ax-sprint` folder, upload it in the app's skills settings, turn it on, and say "Let's use AX Sprint on my idea."
+- **Any chat, without attaching:** paste the whole text of `SKILL.md`, then on a new line `Start AX Sprint.`
 
 ## Tips
 
