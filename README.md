@@ -8,7 +8,7 @@ Everything here is free to use. The patterns come from research and vendor guida
 
 | | What it is |
 |---|---|
-| [**AX Sprint**](skills/ax-sprint/) | A skill that takes an AI product idea from problem to a first prototype plan in about 25 minutes, one question at a time. You leave with a brief, a system prompt, a build prompt for Lovable, Bolt or Cursor, three test scenarios, and a demo pitch. Works in Claude Code, the Claude app, ChatGPT and Gemini. |
+| [**AX Sprint**](skills/ax-sprint/) | A skill that takes an AI product idea from problem to a first prototype plan in about 25 minutes, one question at a time. You leave with a brief, a system prompt, a build prompt for the AI or vibe-coding tool you build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), three test scenarios, and a demo pitch. Works in Claude Code, the Claude app, ChatGPT and Gemini. |
 
 More to come.
 

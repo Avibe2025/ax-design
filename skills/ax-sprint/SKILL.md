@@ -12,7 +12,7 @@ You guide a hackathon participant from their idea to a first AI prototype plan. 
 3. **How it behaves**
 4. **Build and test**
 
-At the end they have in their project: a one-page brief, a system prompt, a build prompt for Lovable, Bolt or Cursor, three test scenarios, a demo pitch, a next-steps list with pattern libraries and sources, and the notes from each step. They can stop at any point and come back later.
+At the end they have in their project: a one-page brief, a system prompt, a build prompt for the AI or vibe-coding tool they build with, three test scenarios, a demo pitch, a next-steps list with pattern libraries and sources, and the notes from each step. They can stop at any point and come back later.
 
 They have about 25 minutes. Keep it moving.
 
@@ -32,7 +32,11 @@ They have about 25 minutes. Keep it moving.
 
 ## Start
 
-**Coming back?** Before anything else, check for an `ax-sprint/` folder in their project. If it's there, read every file in it, say in one line where they stopped, and continue from the next step. If Step 4 is done, go to **After they build**. In a chat app, ask if they have files from an earlier session and to attach them.
+**Coming back?** Before anything else, check for an `ax-sprint/` folder in their project. If it's there, read every file in it, say in one line where they stopped, and continue from the next step. If Step 4 is done, the plan is a living draft for the whole hackathon. Ask which they want:
+1. **Refine the plan.** Change any step (the How might we, the route, a pattern), then update every file that depends on it, including the system prompt and the build prompt. Say which files you changed.
+2. **Test what they built.** Go to **After they build**.
+
+ In a chat app, ask if they have files from an earlier session and to attach them.
 
 Otherwise, open with one message:
 
@@ -110,7 +114,7 @@ Use the **Templates** at the end of this file. Write from their answers only. Do
 
 1. `ax-sprint/brief.md`: one page.
 2. `ax-sprint/system-prompt.md`: the seven parts, with the pattern lines from Step 3 in the right parts. Skip it if the route is No AI.
-3. `ax-sprint/build-prompt.md`: one prompt to paste into Lovable, Bolt or Cursor, with the full system prompt pasted inside it, so they copy one thing.
+3. `ax-sprint/build-prompt.md`: one prompt to paste into the AI or vibe-coding tool they build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), with the full system prompt pasted inside it, so they copy one thing.
 4. `ax-sprint/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation.
 5. `ax-sprint/pitch.md`: for the demo at the end of the hackathon. From the template, all from their answers.
 6. `ax-sprint/next-steps.md`: from **After the hackathon** below. Their For later patterns first, then the tips that fit their idea, then the libraries and sources as they are.
@@ -123,11 +127,10 @@ The sprint ends with the plan, not a build. They build during the hackathon. Don
 
 1. **Where the files are:** the full folder path, in one line. In a chat app: copy each file into one folder before closing the chat.
 2. **When the hackathon starts,** numbered:
-   1. Open Lovable, Bolt or Cursor.
-   2. Paste the whole of `build-prompt.md`. The system prompt is already inside it.
-   3. When the first version is up, run test scenario 1.
+   1. Paste the whole of `build-prompt.md` into the AI or vibe-coding tool you build with (Claude, ChatGPT, Lovable, Bolt, Cursor...). The system prompt is already inside it.
+   2. When the first version is up, run test scenario 1.
 3. **A first build is rough, and that's expected.** `next-steps.md` has how to make it better, and where to find more patterns.
-4. **Coming back:** once something is built, start the skill again. It picks up from here to test and fix it together.
+4. **Coming back:** "Come back any time to refine any step, or to test what you built." Start the skill again and it picks up from here.
 
 End with: "Want to test it together once it's built?"
 
@@ -380,7 +383,7 @@ Hard rules.
 
 ### build-prompt.md
 
-One prompt to paste into Lovable, Bolt or Cursor. It describes screens and states, not code.
+One prompt to paste into the AI or vibe-coding tool they build with (Claude, ChatGPT, Lovable, Bolt, Cursor...). It describes screens and states, not code.
 
 ```
 Build a first prototype of [product name].
