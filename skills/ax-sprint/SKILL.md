@@ -47,13 +47,15 @@ When you first save a file, make a folder `ax-sprint/` in their project. If they
 
 ## Step 1. Problem & pain
 
-Goal: the user's struggle, before any technology. Three messages:
+Goal: the user's struggle, before any technology. Five messages. Here they define it themselves: help when they're stuck, but the answers are theirs.
 
-1. **Who is the user, and when do they need this?** If they're a team (hackathon teams are 3 to 5), ask them to agree on one user before moving on. Other users go in the notes for later.
+1. **Who is the user, and when do they need this?** If they're a team (hackathon teams are 3 to 5), ask them to agree on one user before moving on. Other users go in the notes for later. If they describe themselves, ask once: "You, or users like you? Who exactly?"
 2. **What do they do today, and where does it go wrong?** Lost time, mistakes, or getting stuck.
-3. **How might we.** Draft it from their words and ask them to keep or change it: "How might we help [user] to [do what], so that [outcome]?" If it starts from the technology ("Can we use AI to..."), point it back to the user.
+3. **Why does it go wrong?** One level down, to the cause, not the symptom.
+4. **What does it cost them if it stays like this?** Time, money, stress, or giving up.
+5. **How might we.** Draft it from their words and ask them to keep or change it: "How might we help [user] to [do what], so that [outcome]?" If it starts from the technology ("Can we use AI to..."), point it back to the user.
 
-Save `ax-sprint/01-problem.md`: the user and the moment, today's workflow, where it goes wrong, and the How might we.
+Save `ax-sprint/01-problem.md`: the user and the moment, today's workflow, where it goes wrong, why, what it costs, and the How might we.
 
 ## Step 2. Why AI, and which kind
 
@@ -320,6 +322,8 @@ How might we help [user] to [do what], so that [outcome]?
 - **User:** who, and when they need it
 - **Today:** how they do it now
 - **Where it goes wrong:** lost time, mistakes, or getting stuck
+- **Why:** the cause underneath
+- **What it costs:** time, money, stress, or giving up
 
 ## Why AI
 - **Simpler option checked:** [what it was, and why it isn't enough]
