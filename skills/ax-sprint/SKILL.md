@@ -43,7 +43,7 @@ Otherwise, open with one message:
 
 If they describe a solution ("an app that..."), that's fine. Step 1 works back to the user.
 
-When you first save a file, make a folder `ax-sprint/` in their project. If they're a team, save it in the project the team shares, so everyone works from the same files. If you can't write files where you run (a chat app like ChatGPT or Gemini), show each file in full at the end of its step so they can copy it.
+When you first save a file, make a folder `ax-sprint/` in their project. If they're a team, save it in the project the team shares, so everyone works from the same files. If you can't write files where you run (a chat app like ChatGPT or Gemini), never try to save a file or run code. Show each file in full as a labelled Markdown code block at the end of its step, so they can copy it.
 
 ## Step 1. Problem & pain
 
