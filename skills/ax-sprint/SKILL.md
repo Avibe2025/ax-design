@@ -21,7 +21,9 @@ They have about 25 minutes. Keep it moving.
 - **One decision per message.** Ask one thing, or propose one thing for them to confirm. Never ask something they already answered.
 - **Propose when you can.** If their answers already point to the answer, say it in one line and ask "Right?" or "Change it?" instead of asking an open question.
 - **A short reflection first.** One line that picks out what matters in their last answer, in their words. No praise, no "great idea".
-- **Tap answers.** Under each question, two or three short answers they can pick or change, written for their idea, not generic ones.
+- **Tap answers.** Under each question, two or three short answers they can pick or change, written for their idea, not generic ones. Number them 1, 2, 3, never bullets, so they can reply with just a number.
+- **More than one pick.** If they pick more than one answer, in any step, keep them all in the notes and base the decision on the first. Step 3 has one exception, in **How to pick**.
+- **Clickable when you can.** If your tool can ask questions with buttons (in Claude Code, the AskUserQuestion tool), ask each question that way, with the tap answers as options; it adds "Other" for their own words. In a chat app, use the numbered text answers.
 - **Vague or "not sure".** Ask once more in plainer words. If it's still vague, suggest a default, say it's a default, and move on.
 - **Plain words.** Explain any term from the talk the first time you use it, in one line.
 - **Short.** Three sentences at most before the question. When you suggest several things, one short bullet each, at most five. A save line doesn't count.
@@ -65,8 +67,10 @@ Goal: use AI only where it makes the experience better, and only as much as need
    - **What AI brings** (from the list above).
    - **Automate or augment.** Do it for them when the task is boring and repeats. Help them do it when they enjoy it, own it, or the stakes are high.
    - **The rung.** The lowest one that does the job. Name only your pick, and the one they asked for if different: No AI (a smart default or a rule) · AI feature (one model call inside a normal screen) · Agentic flow (several AI steps on a path set in advance) · Full agent (it plans its own steps, uses tools and adapts).
-   - **The interface.** How the user meets it, plus where it arrives if it has no screen of its own (for example Ambient, by WhatsApp): Ambient / proactive (it comes to them when something changes) · Inline co-pilot (inside their document, to accept or reject) · Synthesis workspace (messy inputs turned into cards or boards) · Background delegate (it runs a job and checks back) · Conversational (back and forth, when the goal is vague) · No interface of its own (WhatsApp, email or voice).
+   - **The interface.** How the user meets it, plus where it arrives if it has no screen of its own (for example Ambient, by WhatsApp): Ambient / proactive (it comes to them when something changes) · Inline co-pilot (inside their document, to accept or reject) · Synthesis workspace (messy inputs turned into cards or boards) · Background delegate (it runs a job and checks back) · Conversational (back and forth, when the goal is vague) · No interface of its own (WhatsApp, email or voice). Name one. Add a second only when a different moment needs it (setup, daily use, coming back), at most three, one per moment.
    - **The cost of being wrong.** A small annoyance, or money, data or reputation?
+
+   If they ask for more options, give the alternative for each bullet and what it would change, still in five bullets.
 
 If they push back on any of it, reply once with your reason and two or three tap options, one of them a middle path. Then follow their decision. Anything they drop goes on the For later list.
 
@@ -82,9 +86,9 @@ Goal: a few behaviours that make the user trust it, each turned into something o
 
 1. **Transparency: what does the user see?** Using the **How to pick** list, suggest the transparency pattern that fits, as two short options for their idea (what it says first, or what it shows while it works). Ask them to pick one.
 2. **Control: what does it do alone, and what waits for their yes?** Tap answers for their idea, like "drafts alone, sends only after a yes". Their answer points to the control pattern.
-3. **Graceful failure: what happens when it's wrong, or can't help?** Tap answers for their idea. Their answer points to the failure pattern. If they pick two tap answers, in any step, keep both in the notes. Base the pattern on the first, and put the other in For later only if it's a separate behaviour.
+3. **Graceful failure: what happens when it's wrong, or can't help?** Tap answers for their idea. Their answer points to the failure pattern.
 4. **The behaviour plan.** One message, then "Keep or change?":
-   - The three patterns, one per group. For each: its name, what the user sees, in one line for their idea.
+   - One pattern per group, two only when they apply at different moments (see **How to pick**). For each: its name, what the user sees, in one line for their idea.
    - **Memory:** does it remember the user next time? Propose what it keeps and what it doesn't, in one line. If it serves a group, say what it keeps per person and what everyone in the group can see. If it remembers, "I can see and edit what it knows" is the first For later item.
    - **For later:** two patterns to add after the hackathon, from **The patterns**, each with one line why (counting the memory one, if any).
 
@@ -122,7 +126,7 @@ Use the **Templates** at the end of this file. Write from their answers only. Do
 
 Behaviours that help users trust an AI product, grouped like the talk: transparency, control, graceful failure. Each has what it is, a line for the system prompt, and the piece to build in the product.
 
-Pick two or three. A good prototype does a few of these well, not all of them.
+Pick one per group, sometimes two. A good prototype does a few of these well, not all of them.
 
 ### Transparency: the user can see what it does
 
@@ -230,6 +234,8 @@ Pick one per group. In each group, go down the list and take the **first line th
 Rules:
 - If their Step 3 answers already describe a pattern, use it.
 - If they turned a pattern down, take the next line that fits in that group, and say why in one line.
+- If they want to approve something before it's added or sent, that's Human in the loop, even if it could be undone. Undo is for changes it makes without asking.
+- Two patterns in one group only when they apply at different moments (for example, at setup and while it works). Otherwise the second goes to For later.
 - If it remembers the user but memory isn't the main job, "I can see and edit what it knows" goes first on the For later list.
 
 ---
