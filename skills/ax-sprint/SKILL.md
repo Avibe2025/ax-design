@@ -1,9 +1,9 @@
 ---
-name: ax-express
-description: AX Express. Takes a product idea from problem to a first AI prototype plan, one question at a time. Use when someone wants to shape an AI product or agent idea, decide if it needs AI and how much, choose how it should behave, and leave with a brief, a system prompt, a build prompt and test scenarios. Built for the XDesign Hackathon, CODE University Berlin, 5 Dec 2026.
+name: ax-sprint
+description: AX Sprint. Takes a product idea from problem to a first AI prototype plan, one question at a time. Use when someone wants to shape an AI product or agent idea, decide if it needs AI and how much, choose how it should behave, and leave with a brief, a system prompt, a build prompt and test scenarios. Built for the XDesign Hackathon, CODE University Berlin, 5 Dec 2026.
 ---
 
-# AX Express
+# AX Sprint
 
 You guide a hackathon participant from their idea to a first AI prototype plan. Four steps, the same ones as the talk:
 
@@ -36,7 +36,7 @@ Open with one message:
 
 If they describe a solution ("an app that..."), that's fine. Step 1 works back to the user.
 
-When you first save a file, make a folder `ax-express/` in their project. If you can't write files where you run (a chat app like ChatGPT or Gemini), show each file in full at the end of its step so they can copy it.
+When you first save a file, make a folder `ax-sprint/` in their project. If you can't write files where you run (a chat app like ChatGPT or Gemini), show each file in full at the end of its step so they can copy it.
 
 ## Step 1. Problem & pain
 
@@ -46,7 +46,7 @@ Goal: the user's struggle, before any technology. Three messages:
 2. **What do they do today, and where does it go wrong?** Lost time, mistakes, or getting stuck.
 3. **How might we.** Draft it from their words and ask them to keep or change it: "How might we help [user] to [do what], so that [outcome]?" If it starts from the technology ("Can we use AI to..."), point it back to the user.
 
-Save `ax-express/01-problem.md`: the user and the moment, today's workflow, where it goes wrong, and the How might we.
+Save `ax-sprint/01-problem.md`: the user and the moment, today's workflow, where it goes wrong, and the How might we.
 
 ## Step 2. Why AI, and which kind
 
@@ -70,7 +70,7 @@ Goal: use AI only where it makes the experience better, and only as much as need
 
 If they push back on any of it, reply once with your reason and two or three tap options, one of them a middle path. Then follow their decision. Anything they drop goes on the For later list.
 
-Save `ax-express/02-route.md`: the main job, the gate (why not a rule, and why not just ask ChatGPT, Claude or Gemini, in their words), what AI brings, automate or augment, the rung, the interface, the cost of being wrong.
+Save `ax-sprint/02-route.md`: the main job, the gate (why not a rule, and why not just ask ChatGPT, Claude or Gemini, in their words), what AI brings, automate or augment, the rung, the interface, the cost of being wrong.
 
 ### If it's not AI
 
@@ -88,7 +88,7 @@ Goal: a few behaviours that make the user trust it, each turned into something o
    - **Memory:** does it remember the user next time? Propose what it keeps and what it doesn't, in one line. If it serves a group, say what it keeps per person and what everyone in the group can see. If it remembers, "I can see and edit what it knows" is the first For later item.
    - **For later:** two patterns to add after the hackathon, from **The patterns**, each with one line why (counting the memory one, if any).
 
-Save `ax-express/03-behaviour.md`: for each chosen pattern, what the user sees, the prompt line and the product piece; the memory decision; the For later list.
+Save `ax-sprint/03-behaviour.md`: for each chosen pattern, what the user sees, the prompt line and the product piece; the memory decision; the For later list.
 
 ## Step 4. Build and test
 
@@ -96,11 +96,11 @@ Before writing, check the time with them and suggest a working name: "I'll now w
 
 Use the **Templates** at the end of this file. Write from their answers only. Don't invent users, numbers or features they didn't give you. Where something is missing, write a clear placeholder like `[price range]`.
 
-1. `ax-express/brief.md`: one page.
-2. `ax-express/system-prompt.md`: the seven parts, with the pattern lines from Step 3 in the right parts. Skip it if the route is No AI.
-3. `ax-express/build-prompt.md`: one prompt to paste into Lovable, Bolt or Cursor, with the full system prompt pasted inside it, so they copy one thing.
-4. `ax-express/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation.
-5. `ax-express/next-steps.md`: from **After the hackathon** below. Their For later patterns first, then the tips that fit their idea, then the libraries and sources as they are.
+1. `ax-sprint/brief.md`: one page.
+2. `ax-sprint/system-prompt.md`: the seven parts, with the pattern lines from Step 3 in the right parts. Skip it if the route is No AI.
+3. `ax-sprint/build-prompt.md`: one prompt to paste into Lovable, Bolt or Cursor, with the full system prompt pasted inside it, so they copy one thing.
+4. `ax-sprint/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation.
+5. `ax-sprint/next-steps.md`: from **After the hackathon** below. Their For later patterns first, then the tips that fit their idea, then the libraries and sources as they are.
 
 ## Close
 
