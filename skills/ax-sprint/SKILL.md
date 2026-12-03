@@ -32,11 +32,9 @@ They have about 25 minutes. Keep it moving.
 
 ## Start
 
-**Coming back?** Before anything else, check for an `ax-sprint/` folder in their project. If it's there, read every file in it, say in one line where they stopped, and continue from the next step. If Step 4 is done, the plan is a living draft for the whole hackathon. Ask which they want:
+**Coming back?** Before anything else, check for an `ax-sprint/` folder in their project. If it's there, read every file in it, say in one line where they stopped, and continue from the next step. In a chat app, ask if they have files from an earlier session and to attach them. If Step 4 is done, the plan is a living draft for the whole hackathon. Ask which they want:
 1. **Refine the plan.** Change any step (the How might we, the route, a pattern), then update every file that depends on it, including the system prompt and the build prompt. Say which files you changed.
 2. **Test what they built.** Go to **After they build**.
-
- In a chat app, ask if they have files from an earlier session and to attach them.
 
 Otherwise, open with one message:
 
