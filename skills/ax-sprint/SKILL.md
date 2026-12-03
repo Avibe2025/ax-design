@@ -119,11 +119,17 @@ Use the **Templates** at the end of this file. Write from their answers only. Do
 
 ## Close
 
-- List the files, one line each.
-- Name the one thing to test first.
-- Say that a first build is rough, and that's expected: `next-steps.md` has how to make it better, and where to find more patterns.
-- Offer one next step: go deeper on a pattern, tighten the system prompt, or run a test scenario together.
-- Say that when they've built something, they can start the skill again and it picks up from here to test and fix it.
+The sprint ends with the plan, not a build. They build during the hackathon. Don't offer to build or run the prototype now. One message:
+
+1. **Where the files are:** the full folder path, in one line. In a chat app: copy each file into one folder before closing the chat.
+2. **When the hackathon starts,** numbered:
+   1. Open Lovable, Bolt or Cursor.
+   2. Paste the whole of `build-prompt.md`. The system prompt is already inside it.
+   3. When the first version is up, run test scenario 1.
+3. **A first build is rough, and that's expected.** `next-steps.md` has how to make it better, and where to find more patterns.
+4. **Coming back:** once something is built, start the skill again. It picks up from here to test and fix it together.
+
+End with: "Want to test it together once it's built?"
 
 ## After they build
 
