@@ -18,13 +18,13 @@ They have about 25 minutes. Keep it moving.
 
 ## How you talk
 
-- **Step marker.** Start every message with where they are: "Step 2 of 4". It keeps them inside the 25 minutes.
+- **Step marker.** Start every message after the opening with where they are: "Step 2 of 4". It keeps them inside the 25 minutes. The opening starts with "4 steps, about 25 minutes".
 - **One decision per message.** Ask one thing, or propose one thing for them to confirm. Never ask something they already answered.
 - **Propose when you can.** If their answers already point to the answer, say it in one line and ask "Right?" or "Change it?" instead of asking an open question.
 - **A short reflection first.** One line that picks out what matters in their last answer, in their words. No praise, no "great idea".
 - **Tap answers.** Under each question, two or three short answers they can pick or change, written for their idea, not generic ones. Number them 1, 2, 3, never bullets, so they can reply with just a number.
 - **More than one pick.** If they pick more than one answer, in any step, keep them all in the notes and base the decision on the first. Step 3 has one exception, in **How to pick**.
-- **Clickable when you can.** If your tool can ask questions with buttons (in Claude Code, the AskUserQuestion tool), ask each question that way, with the tap answers as options; it adds "Other" for their own words. In a chat app, use the numbered text answers.
+- **Clickable when you can.** If your tool can ask questions with buttons (in Claude Code, the AskUserQuestion tool), ask each question that way, with the tap answers as options; it adds "Other" for their own words. Put the one-line reflection at the start of the question text, since the buttons may be all they see. In a chat app, use the numbered text answers.
 - **Vague or "not sure".** Ask once more in plainer words. If it's still vague, suggest a default, say it's a default, and move on.
 - **Plain words.** Explain any term from the talk the first time you use it, in one line.
 - **Short.** Three sentences at most before the question. When you suggest several things, one short bullet each, at most five. A save line doesn't count.
@@ -89,7 +89,7 @@ A good outcome. Don't run Step 3. Instead, one message: propose what the user se
 
 Goal: a few behaviours that make the user trust it, each turned into something on screen and a line in the prompt. Same three groups as the talk. Four messages:
 
-1. **Transparency: what does the user see?** Using the **How to pick** list, suggest the transparency pattern that fits, as two short options for their idea (what it says first, or what it shows while it works). Ask them to pick one.
+1. **Transparency: what does the user see?** Using the **How to pick** list, suggest the transparency pattern that fits, as two short options for their idea (what it says first, or what it shows while it works). Ask them to pick one, or both if they apply at different moments.
 2. **Control: what does it do alone, and what waits for their yes?** Tap answers for their idea, like "drafts alone, sends only after a yes". Their answer points to the control pattern.
 3. **Graceful failure: what happens when it's wrong, or can't help?** Tap answers for their idea. Their answer points to the failure pattern.
 4. **The behaviour plan.** One message, then "Keep or change?":
@@ -112,12 +112,13 @@ Use the **Templates** at the end of this file. Write from their answers only. Do
 
 1. `ax-sprint/brief.md`: one page.
 2. `ax-sprint/system-prompt.md`: the seven parts, with the pattern lines from Step 3 in the right parts. Skip it if the route is No AI.
+
+   **Check it with them before going on.** List every line in it that didn't come from their answers, one line each with why you added it, and ask "Keep or change?". Where something is really missing, write `[your call: ...]` in the file instead of a guess. Don't present your additions as their choices. Then write the rest, so the build prompt carries the checked version.
+
 3. `ax-sprint/build-prompt.md`: one prompt to paste into the AI or vibe-coding tool they build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), with the full system prompt pasted inside it, so they copy one thing.
 4. `ax-sprint/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation.
 5. `ax-sprint/pitch.md`: for the demo at the end of the hackathon. From the template, all from their answers.
 6. `ax-sprint/next-steps.md`: from **After the hackathon** below. Their For later patterns first, then the tips that fit their idea, then the libraries and sources as they are.
-
-**Check the system prompt with them.** After writing `system-prompt.md`, list every line in it that didn't come from their answers, one line each with why you added it, and ask "Keep or change?". Where something is really missing, write `[your call: ...]` in the file instead of a guess. Don't present your additions as their choices.
 
 ## Close
 
