@@ -1,6 +1,6 @@
 # AX Sprint
 
-A skill that takes a product idea from problem to a first AI prototype plan, one question at a time. In about 25 minutes you leave with a one-page brief, a system prompt, a build prompt for Lovable, Bolt or Cursor, and three test scenarios.
+A skill that takes a product idea from problem to a first AI prototype plan, one question at a time. In about 25 minutes you leave with a one-page brief, a system prompt, a build prompt for Lovable, Bolt or Cursor, three test scenarios, and a demo pitch.
 
 It was made for the XDesign Hackathon at CODE University Berlin (5 Dec 2026), as the hands-on part of the talk "AI AX Workbook". It works for any AI product or agent idea.
 
@@ -39,6 +39,8 @@ In Claude Code it saves each step as a file in an `ax-sprint/` folder in your pr
 
 ## Tips
 
+- Stop any time. Start it again later and it picks up where you left off (in a chat app, attach your saved files). Once you've built something, it helps you test and fix it.
+- Working as a team? Keep the `ax-sprint/` folder in your shared project.
 - A messy idea is fine. It asks one question at a time and offers answers you can tap or change.
 - "Not sure" is a fine answer. It suggests a default and moves on.
 - Short on time? Say so before Step 4, and it writes the brief and the build prompt first.
