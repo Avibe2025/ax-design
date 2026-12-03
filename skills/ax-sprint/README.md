@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/Avibe2025/ax-design/main/skills/ax-sprint/SKIL
 1. **Get the skill.** Copy the link above, or download `SKILL.md` (open it and use the download button).
 2. **Open your tool.**
    - **Claude Code:** paste the link and say "install this skill". It saves it to `.claude/skills/ax-sprint/`.
-   - **ChatGPT, Claude or Gemini:** open a new chat and attach `SKILL.md`.
+   - **ChatGPT, Claude or Gemini:** open a new chat and attach `SKILL.md`. Attach the file rather than pasting the link: through a link, some chat apps read only part of it.
 3. **Start.** Type `Start AX Sprint.` It asks one step at a time.
 
 In Claude Code it saves each step as a file in an `ax-sprint/` folder in your project. In a chat app it shows each file at the end of its step for you to copy.
