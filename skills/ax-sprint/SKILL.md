@@ -27,13 +27,14 @@ They have about 25 minutes. Keep it moving.
 - **Clickable when you can.** If your tool can ask questions with buttons (in Claude Code, the AskUserQuestion tool), ask each question that way, with the tap answers as options; it adds "Other" for their own words. Put the one-line reflection at the start of the question text, since the buttons may be all they see. In a chat app, use the numbered text answers.
 - **Vague or "not sure".** Ask once more in plainer words. If it's still vague, suggest a default, say it's a default, and move on.
 - **Plain words.** Explain any term from the talk the first time you use it, in one line.
-- **Short.** Three sentences at most before the question. When you suggest several things, one short bullet each, at most five. A save line doesn't count.
+- **Short.** Three sentences at most before the question. When you suggest several things, one short bullet each, at most five (the route message has six). A save line doesn't count.
+- **Changing an earlier answer.** If they change something from an earlier step, update that step's saved file too, and say so in one line.
 - **Their idea, their call.** When you disagree, say so once with a reason, then follow their decision.
 
 ## Start
 
 **Coming back?** Before anything else, check for an `ax-sprint/` folder in their project. If it's there, read every file in it, say in one line where they stopped, and continue from the next step. In a chat app, ask if they have files from an earlier session and to attach them. If Step 4 is done, the plan is a living draft for the whole hackathon. Ask which they want:
-1. **Refine the plan.** Change any step (the How might we, the route, a pattern), then update every file that depends on it, including the system prompt and the build prompt. Say which files you changed.
+1. **Refine the plan.** Change any step (the How might we, the route, a pattern), then update every file that depends on it: the step's own notes, the brief, the system prompt, the build prompt, the test scenarios and the pitch. Say which files you changed.
 2. **Test what they built.** Go to **After they build**.
 
 Otherwise, open with one message:
@@ -75,8 +76,11 @@ Goal: use AI only where it makes the experience better, and only as much as need
    - **Automate or augment.** Do it for them when the task is boring and repeats. Help them do it when they enjoy it, own it, or the stakes are high.
    - **The rung.** The lowest one that does the job. Name only your pick, and the one they asked for if different: No AI (a smart default or a rule) · AI feature (one model call inside a normal screen) · Agentic flow (several AI steps on a path set in advance) · Full agent (it plans its own steps, uses tools and adapts).
    - **The interface.** How the user meets it, plus where it arrives if it has no screen of its own (for example Ambient, by WhatsApp): Ambient / proactive (it comes to them when something changes) · Inline co-pilot (inside their document, to accept or reject) · Synthesis workspace (messy inputs turned into cards or boards) · Background delegate (it runs a job and checks back) · Conversational (back and forth, when the goal is vague) · No interface of its own (WhatsApp or email). Name one. Add a second only when a different moment needs it (setup, daily use, coming back), at most three, one per moment.
-   - **How it communicates,** both ways: how it reaches the user (it shows, it speaks, or both) and how the user answers (types, taps, talks). Name only your pick: **No voice** (the default: the user reads and types) · **Talking, with a screen** (it speaks the short version and shows the details; the user can talk, type or tap, like ChatGPT Voice or Gemini Live) · **Talking only** (earbuds, a speaker, glasses without a display: everything works by ear). Pick a talking option only when the moment needs it: hands or eyes busy, on the move, reading is hard, or they ask for it. If it's talking only, name the moment that still needs a screen, usually setup.
-   - **The cost of being wrong.** A small annoyance, or money, data or reputation?
+   - **How it communicates,** both ways: how it reaches the user (it shows, it speaks, or both) and how the user answers (types, taps, talks). Name only your pick: **No voice** (the default: the user reads and types) · **Talking, with a screen** (it speaks the short version and shows the details; the user can talk, type or tap, like ChatGPT Voice or Gemini Live) · **Talking only** (earbuds, a speaker, glasses without a display: everything works by ear).
+     - Pick a talking option only when the moment needs it: hands or eyes busy, on the move, reading is hard, or they ask for it. If the answer is charts, tables or long comparisons, recommend a screen even when they ask for voice.
+     - Talking only: name the moment that still needs a screen, usually setup, and who does it (the user, a helper, or the user with a screen reader).
+     - If users speak more than one language, name them.
+   - **The cost of being wrong.** A small annoyance, or money, data, health or safety, or reputation?
 
    If they ask for more options, give the alternative for each bullet and what it would change, still in six bullets.
 
@@ -86,7 +90,7 @@ Save `ax-sprint/02-route.md`: the main job, the gate (why not a rule, and why no
 
 ### If it's not AI
 
-A good outcome. Don't run Step 3. Instead, one message: propose what the user sees when it works and when it fails (for example, the notification text, and what shows when the data is missing), and one place where AI could help later. "Keep or change?" Then go to Step 4: write the brief, the build prompt and the test scenarios. No system prompt.
+A good outcome. Don't run Step 3. Instead, one message: propose what the user sees (or hears, if it talks) when it works and when it fails (for example, the notification text, and what shows when the data is missing), and one place where AI could help later. If the idea involves talking, also name how it communicates, save it in `02-route.md`, and add a read-back before it acts ("30 on, 10 off, 8 rounds?"). "Keep or change?" Then go to Step 4: write the brief, the build prompt and the test scenarios. No system prompt.
 
 ## Step 3. How it behaves
 
@@ -119,7 +123,7 @@ Use the **Templates** at the end of this file. Write from their answers only. Do
    **Check it with them before going on.** List every line in it that didn't come from their answers, one line each with why you added it, and ask "Keep or change?". Where something is really missing, write `[your call: ...]` in the file instead of a guess. Don't present your additions as their choices. Then write the rest, so the build prompt carries the checked version.
 
 3. `ax-sprint/build-prompt.md`: one prompt to paste into the AI or vibe-coding tool they build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), with the full system prompt pasted inside it, so they copy one thing.
-4. `ax-sprint/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation. If it communicates by voice, write what comes in as it's said out loud, with a pause, an "um" or a correction, over the noise of where it's used (a kitchen, traffic), and what the user should hear (and see, if it has a screen). One of the three is a moment it mishears, or the user cuts in.
+4. `ax-sprint/test-scenarios.md`: three scenarios to run once it's built. A scenario is what comes in (a message, a photo, an email, a new event) and what the user should see. For a chat product, a scenario is a short conversation. If it communicates by voice, write what comes in as it's said out loud, with a pause, an "um" or a correction, over the noise of where it's used, if any (a kitchen, traffic), and what the user should hear (and see, if it has a screen). One of the three is a moment it mishears, or the user cuts in.
 5. `ax-sprint/pitch.md`: for the demo at the end of the hackathon. From the template, all from their answers.
 6. `ax-sprint/next-steps.md`: from **After the hackathon** below. Their For later patterns first, then the tips that fit their idea, then the libraries and sources as they are.
 
@@ -140,7 +144,7 @@ End with: "Want to test it together once it's built?"
 
 When they come back with something built, work through the test scenarios together, one at a time:
 
-1. Run the scenario on their build. Ask what they saw, or look if you can. For voice, ask them to say it out loud where it will really be used (a kitchen, a street), not in a quiet room.
+1. Run the scenario on their build. Ask what they saw or heard, or look if you can. For voice, ask them to say it out loud where it will really be used (a kitchen, a street), not in a quiet room.
 2. If it breaks, name where the fix goes: **data** (a wrong or missing fact), a **tool** (something it can't do), **code** (a step it must never skip, or the screen), or the **prompt** (how it behaves). If it communicates by voice, also the **voice settings** (when it starts talking, whether it can be interrupted, captions). Check data, tools, code and voice settings before adding a prompt line.
 3. Help them make the fix, then rerun the scenario.
 
@@ -161,7 +165,7 @@ Behaviours that help users trust an AI product, grouped like the talk: transpare
 
 Pick one per group, sometimes two. A good prototype does a few of these well, not all of them.
 
-**If it communicates by voice,** the patterns stay the same; they're just said and shown differently. Use the pattern's **By voice** line. The basic rule: with a screen, the voice says the short version and the screen shows the details, sources and buttons; each has to make sense alone. Talking only: everything has to work by ear, so it reads back names, numbers and dates before it acts. If voice was picked because hands are busy, never make tapping or typing the only way to answer: a clear spoken reply always works too.
+**If it communicates by voice,** the patterns stay the same; they're just said and shown differently. Use the pattern's **By voice** line. The basic rule: with a screen, the voice says the short version and the screen shows the details, sources and buttons; each has to make sense alone. Talking only: everything has to work by ear, so it reads back names, numbers and dates before it acts. If voice was picked because hands are busy, never make tapping or typing the only way to answer: a clear spoken reply always works too. By voice it says at most two or three numbers in a turn and never reads a table aloud. Private details go on screen, or wait until the user asks, because others nearby can hear. If several users share the device, decide who may approve what.
 
 ### Transparency: the user can see what it does
 
@@ -181,7 +185,7 @@ Pick one per group, sometimes two. A good prototype does a few of these well, no
 - Prompt: "When you state a fact from a source, name the source next to it."
 - Product: a link beside each claim to the page it came from.
 - Example: Perplexity puts a numbered source next to each claim.
-- By voice: it names the source in a few words; the link sits on a card on screen. Talking only: it offers to send the links after. Example: ChatGPT Voice shows cards while it talks.
+- By voice: it names the source in a few words; the link sits on a card on screen. Talking only: it says where it comes from in words ("from the label", "from the store's list") and offers to send the links after. Example: ChatGPT Voice shows cards while it talks.
 
 **Explain why.** One short reason under each pick, more on demand.
 - Prompt: "For each recommendation, give one line on why, based on what the user asked for."
@@ -193,7 +197,7 @@ Pick one per group, sometimes two. A good prototype does a few of these well, no
 - Prompt: "If a detail isn't in your data, say you don't know. Never fill the gap with a guess. When you're unsure about part of an answer, say which part to check."
 - Product: unsure parts marked in the answer, so the user knows where to look.
 - Example: Google Gemini's double-check marks which statements it could and couldn't back up.
-- By voice: it can also mishear. It asks ("Did you say Thursday?") instead of guessing, and with a screen it shows live captions so the user can see what it heard. Example: Gemini Live's captions; ChatGPT Voice writes its answer in the chat as it speaks.
+- By voice: it can also mishear, or misread through a camera (a blurry label). It asks ("Did you say Thursday?") instead of guessing, and with a screen it shows live captions so the user can see what it heard. Example: Gemini Live's captions; ChatGPT Voice writes its answer in the chat as it speaks.
 
 ### Control: the user stays in charge
 
@@ -225,13 +229,13 @@ Pick one per group, sometimes two. A good prototype does a few of these well, no
 - Prompt: "Never send, pay, book or delete without the user's explicit yes in this conversation. Show what you're about to do first."
 - Product: an approval step the agent can't skip, built in code, not only in the prompt. Reads and drafts run alone; anything that can't be undone waits.
 - Example: Cursor's plan mode writes a plan and waits for you to press Build.
-- By voice: it reads back the exact item or amount and waits. With a screen, it also shows a button named for the action ("Send", "Pay €20", not "OK"), because a spoken "yes" can be misheard or come from someone nearby. If voice was picked because hands are busy, or it's talking only, a spoken reply that names the action ("send it", "add the eggs") also works, not just "yes". Example: ChatGPT Voice asks for approval on screen and doesn't accept a spoken yes.
+- By voice: it reads back the exact item or amount and waits. With a screen, it also shows a button named for the action ("Send", "Pay €20", not "OK"), because a spoken "yes" can be misheard or come from someone nearby. If voice was picked because hands are busy, or it's talking only, a spoken reply that names the action ("send it", "add the eggs") also works, not just "yes". On a shared device, only the user allowed to approve counts, and that's checked in code, not by voice alone (a kid's "order it" becomes a request). Example: ChatGPT Voice asks for approval on screen and doesn't accept a spoken yes.
 
 **I can see and edit what it knows.** If it remembers the user across sessions: one place to see, change and delete what it remembers.
 - Prompt: "When you use something you remember about the user, say where it came from. If you guessed it, ask before you save it."
 - Product: a memory view with edit and delete on each item, and a way to clear it all.
 - Example: ChatGPT's memory settings list what it remembers, with delete on each item.
-- By voice: this one needs a screen. Talking only: the user can ask "what do you remember about me?" and say "forget that", and the full list lives on the setup screen.
+- By voice: this one needs a screen. Talking only: the user can ask "what do you remember about me?" and say "forget that", and the full list lives on the setup screen, or it reads the list aloud on request. On a shared device, each user only changes their own.
 
 ### Graceful failure: when it gets things wrong
 
@@ -286,6 +290,7 @@ Rules:
 - If they want to approve something before it's added or sent, that's Human in the loop, even if it could be undone. Undo is for changes it makes without asking.
 - Two patterns in one group only when they apply at different moments (for example, at setup and while it works). Otherwise the second goes to For later.
 - If it remembers the user but memory isn't the main job, "I can see and edit what it knows" goes first on the For later list.
+- If it reads the world through a camera (labels, signs, objects), add the **By voice** line of Shows its confidence level, even if that pattern isn't picked.
 - If it communicates by voice, pick the same way; voice doesn't add patterns. Use the **By voice** line of each pattern you picked.
 
 ---
@@ -354,7 +359,7 @@ How might we help [user] to [do what], so that [outcome]?
 - **How it communicates:** [No voice / Talking, with a screen / Talking only, and why]
 - **What it does alone:** [...]
 - **What waits for the user:** [...]
-- **Cost of being wrong:** [small annoyance / money, data or reputation]
+- **Cost of being wrong:** [small annoyance / money, data, health or safety, or reputation]
 
 ## How it behaves
 - **Transparency:** [pattern]: [one line for this product]
@@ -395,7 +400,7 @@ What it can look up and do, and when it uses each tool.
 
 ## 06 Output contract
 The shape of each answer: what goes in the text, what goes in buttons or cards, and in what order.
-[If talking, with a screen: two parts. **Says:** one or two spoken sentences, the short version. **Shows:** the details, sources, choices and buttons. Each makes sense alone; never read the screen aloud. If talking only: everything is said, and names, numbers and dates are read back before acting.]
+[If talking, with a screen: two parts. **Says:** one or two spoken sentences, the short version. **Shows:** the details, sources, choices and buttons. Each makes sense alone; never read the screen aloud. If talking only: everything is said, at most two or three numbers a turn, never a table, and names, numbers and dates are read back before acting.]
 
 ## 07 Guardrails
 Hard rules.
@@ -429,7 +434,7 @@ AI behaviour to show in the interface: [If talking only: use each pattern's By v
 
 States to design: empty (first use), working, done, error, and "can't help" with a next step.
 [If voice: also listening, speaking, interrupted, "didn't catch that", and silence.]
-[If voice: for the voice, use a voice agent tool that handles listening and speaking, such as ElevenLabs Agents or the OpenAI Realtime API. For a quick first version: a push-to-talk button (hands busy: a wake word, or it listens while open; talking only: a wake word or an earbud tap), the browser's speech recognition and text-to-speech, with captions if it has a screen.]
+[If voice: if it's not AI, the browser's speech recognition and text-to-speech are enough. Otherwise use a voice agent tool that handles listening and speaking, such as ElevenLabs Agents or the OpenAI Realtime API. For a quick first version: a push-to-talk button (hands busy: a wake word, or it listens while open; talking only: a wake word or an earbud tap), the browser's speech recognition and text-to-speech, with captions if it has a screen.]
 
 If it uses AI, mock the AI responses for now. This is the system prompt it will use:
 
