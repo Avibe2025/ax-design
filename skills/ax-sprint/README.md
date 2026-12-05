@@ -1,6 +1,6 @@
 # AX Sprint
 
-A skill that takes a product idea from problem to a first AI prototype plan, one question at a time. In about 20 minutes and about 12 questions you leave with one plan file: the problem, every decision and why, the experience you're building, how it behaves, a system prompt, a build prompt for the AI or vibe-coding tool you build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), tests, a demo pitch, and ways to keep going with sources.
+A skill that takes a product idea from problem to a first AI prototype plan, one question at a time. In about 20 to 25 minutes and about 14 questions you leave with one plan file: the problem, every decision and why, the experience you're building, how it behaves, a system prompt, a build prompt for the AI or vibe-coding tool you build with (Claude, ChatGPT, Lovable, Bolt, Cursor...), tests, a demo pitch, and ways to keep going with sources.
 
 It was made for the XDesign Hackathon at CODE University Berlin (5 Dec 2026), as the hands-on part of the talk "AI AX Workbook". It works for any AI product or agent idea.
 
