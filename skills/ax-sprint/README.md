@@ -9,7 +9,7 @@ It was made for the XDesign Hackathon at CODE University Berlin (5 Dec 2026), as
 Four steps, one decision per message, with options to tap:
 
 1. **Problem & pain.** Who the user is, what they do today, where it goes wrong.
-2. **Why AI, and which kind.** Could a plain rule do it? If users can just ask ChatGPT, Claude or Gemini, why build it? Then automate or augment, and it proposes how much freedom it gets, the interface and how it communicates, for you to keep or change.
+2. **Why AI, and which kind.** Could a plain rule do it? If not, what does AI bring? Then automate or augment, and it proposes how much freedom it gets, the interface and how it communicates, for you to keep, change or explore further.
 3. **How it behaves.** What users see, what it does alone, what happens when it's wrong or can't help. Each answer becomes a pattern with a real product example.
 4. **Build and test.** The plan file, with a build prompt you can paste as it is.
 

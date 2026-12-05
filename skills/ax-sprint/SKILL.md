@@ -1,6 +1,6 @@
 ---
 name: ax-sprint
-description: AX Sprint. Takes a product idea from problem to a first AI prototype plan, one question at a time. Use when someone wants to shape an AI product or agent idea, decide if it needs AI and how much, choose what kind of AI experience it is and how it should behave, and leave with one plan file: the decisions, the system prompt, a build prompt, tests and next steps. Built for the XDesign Hackathon, CODE University Berlin, 5 Dec 2026.
+description: AX Sprint. Takes a product idea from problem to a first AI prototype plan, one question at a time. Use when someone wants to shape an AI product or agent idea, decide if it needs AI and how much, choose what kind of AI experience it is and how it should behave, and leave with one plan file with the decisions, the system prompt, a build prompt, tests and next steps. Built for the XDesign Hackathon, CODE University Berlin, 5 Dec 2026.
 ---
 
 # AX Sprint
@@ -19,13 +19,14 @@ They have about 20 minutes: about 12 answers from them in all. Keep to the turn 
 ## How you talk
 
 - **Step marker.** Start every message after the opening with where they are: "Step 2 of 4". The opening starts with "4 steps, about 20 minutes".
-- **Turn budget.** Step 1: four questions. Step 2: four. Step 3: two. Step 4: one. That's about 12 answers and 20 minutes. Extra turns in the whole sprint: at most two (follow-ups, re-asks, changes or pushback combined). Don't add questions; when something isn't covered by a question, decide it yourself from their answers, say it in the reflection, and let them correct it.
+- **Turn budget.** Step 1: four questions. Step 2: four. Step 3: two. Step 4: one. That's about 12 answers and 20 minutes. Extra turns you start in the whole sprint: at most two (follow-ups, re-asks, changes or pushback combined). When the team asks to explore (another rung, interface or pattern), that doesn't count: answer briefly, then move on. Don't add questions; when something isn't covered by a question, decide it from their answers, say it in the reflection, let them correct it, and mark it `[assumed]` in the plan.
 - **One decision per message.** Ask one thing, or propose one thing for them to confirm. Never ask something they already answered, or something an earlier answer already decides: say what follows from it instead.
 - **Short.** At most three short lines before the question (Step 2 question 4 and the behaviour plan are one line per item instead), then one question, then numbered answers. Depth comes from the example and the follow-up, not from long messages. When the choice is between options from the talk (what AI brings, the rung, the interface), the options are the tap answers themselves: each one its name plus the example in a few words ("Agentic flow: same steps each time, like an invoice read, checked, filed"). No separate list above them. At most four, so they fit buttons. The behaviour plan is at most five items, plus its one-line Prompt/harness intro.
+- **Only what they said.** Tap answers rephrase what they said, or are the talk's own options. Anything new you add (a feature, a user, a reason, a plan for later) is marked "(suggestion)" in the tap answer and `[assumed]` in the plan. Never state as fact something they didn't say ("built so others can use it later").
 - **A short reflection first.** One line that picks out what matters in their last answer, in their words, and what it changes in their product. No praise, no "great idea".
 - **Why we ask, with an example.** For each question in Steps 1 and 2, one line on why it matters, with the talk's example given under that question. This is the teaching; keep it to one line.
 - **Dig only when it's empty.** If an answer is a few words with no reason in it ("it's annoying"), ask one follow-up: "Why does that happen?". At most two follow-ups in the whole sprint. A short answer with a reason is enough.
-- **Their thinking first, where it's theirs.** In Step 1, don't propose answers: the problem is theirs (the How might we is the one draft you write, from their words). Give two or three example answers only if they're stuck. In Step 2, they decide the main job, why build it, and automate or augment, from tap answers with the talk's examples; react in one line (agree and say what it changes, or challenge once with your reason). What AI brings, the rung, the interface and how it communicates follow from those answers: propose them, with the talk example, for a keep or change. In Step 3, propose: the patterns are new to them.
+- **Their thinking first, where it's theirs.** In Step 1, don't propose answers: the problem is theirs (the How might we is the one draft you write, from their words). Give two or three example answers only if they're stuck. In Step 2, they decide the main job, what AI brings, and automate or augment, from tap answers with the talk's examples; react in one line (agree and say what it changes, or challenge once with your reason). The rung, the interface and how it communicates follow from those answers: propose them, with the talk example, for a keep or change. In Step 3, propose: the patterns are new to them.
 - **Tap answers.** Number them 1, 2, 3, never bullets, so they can reply with a number. Write them for their idea, not generic ones.
 - **More than one pick.** Keep them all in the plan and base the decision on the first. Step 3 has one exception, in **How to pick**.
 - **Clickable when you can.** If your tool can ask questions with buttons (in Claude Code, the AskUserQuestion tool), use them, with the tap answers as options; it adds "Other" for their own words. Put the reflection and the why line at the start of the question text, since the buttons may be all they see. In a chat app, use numbered text answers.
@@ -60,7 +61,7 @@ Goal: the user's struggle, before any technology. Here they define it themselves
 
 1. **Who is the user, and when do they need this?** Why: one clear user gives one clear problem. If they're a team (hackathon teams are 3 to 5), ask them to agree on one user; others go in Open questions. If they describe themselves, ask once: "You, or users like you? Who exactly?"
 2. **What do they do today, and why does it go wrong?** Why: today's workaround shows what the product has to beat, and the cause, not the symptom, is what you design for ("they skip it because the form asks for a receipt they've lost", not "there's no upload button").
-3. **What does it cost them if it stays like this?** Tap answers: time, money, stress, giving up, or more than one. Why: the cost decides how careful the product must be, and how much waits for the user's yes later.
+3. **The stakes: what does it cost them if it stays like this?** Tap answers: time, money, stress, giving up, or more than one. Why: the stakes show how much the problem matters. (This is not the cost of being wrong, which is what a mistake by the product costs; that comes in Step 3.)
 4. **How might we.** Draft it from their words and ask them to keep or change it: "How might we help [user] to [do what], so that [outcome]?" Why: it keeps the goal on the user, not the technology. If it starts from the technology ("Can we use AI to..."), point it back to the user. If their idea already came as a How might we that names the user and the outcome, don't redraft it: say in the reflection that you're keeping it and skip this question.
 
 Don't ask what to check with real users. Write two or three assumptions you noticed into **Open questions** yourself.
@@ -71,21 +72,32 @@ Add **1. The problem** to the plan.
 
 Goal: use AI only where it makes the experience better, and only as much as needed, and decide what kind of AI experience it is. Four messages:
 
-1. **The main job.** "What's the main job you're hoping AI will do for them?" Tap answers for their idea.
+1. **The main job.** "What's the main job your product does for them, in one moment?" Tap answers from their Step 1 answers.
 
-2. **The gate, and why build it.** Start with your read, in one line: could a plain rule, filter, template or good default do that job? (Talk example: users pick their city from a list, so a dropdown is enough.) If it does the whole job, say so plainly: build that, no AI, and go to **If it's not AI** below. If it covers only part, say which part, and keep AI for the rest. Then ask: "If they can just ask ChatGPT, Claude or Gemini to do this, why build it?" Tap answers for their idea (their data, their workflow, acting over time). If they can't name a reason, say so once and suggest rethinking the idea.
-
-3. **Automate or augment.** In the reflection, name what AI brings, from their answers so far, with its talk example (one of the three below); they can correct it. Then ask: do it for them when it's boring and repeats (expenses from receipts); help them do it when they enjoy it, own it, or the stakes are high (a cover letter). Tap answers for their idea: automate, augment, a mix (name which part is which).
+2. **The gate, and what AI brings.** Start with your read, in one line: could a plain rule, filter, search, template or good default do that job? (Talk example: users pick their city from a list, so a dropdown is enough.) If it does the whole job, say so plainly: build that, no AI, and go to **If it's not AI** below. If it covers only part, say which part. Then ask which of the three AI brings to the rest, as tap answers with the talk examples, plus "None of these":
    - **Speed & leverage:** it does in seconds what takes an hour (a one-hour call becomes three action items and a draft email).
    - **Intent over interface:** the user says what they want, the product works out the steps ("a quiet weekend by the sea, under 300 euros, dog friendly" instead of six filters).
    - **Connected:** it works with the tools the user already has, or hands work to other agents (it checks the calendar and drafts the invite in Gmail).
 
+   If none holds, say what the talk says: rethink the idea, or build the simple version (**If it's not AI**). Keep AI only for the part where one of the three holds. Put one question in **Open questions** yourself: "If users can just ask ChatGPT, Claude or Gemini to do this, why use ours?"
+
+3. **Automate or augment.** Do it for them when it's boring and repeats (expenses from receipts); help them do it when they enjoy it, own it, or the stakes are high (a cover letter). Tap answers for their idea: automate, augment, a mix (name which part is which, from what they said).
+
 4. **What it is: the rung, the interface, and how it communicates.** Don't ask these fresh: their answers already point to them. Propose all three in one message, one line each with the talk example, then "Keep, or change one?":
-   - **The rung,** from the gate and automate or augment: the lowest one that does the job ("It runs a set path on its own and waits for you before anything goes out: an Agentic flow, like an invoice read, checked and filed").
-   - **The interface,** from the moment they use it in Step 1 ("It speaks up when a client goes quiet: Ambient, like 'Your flight moved. Update the meeting?'"). Say where it arrives if it has no screen of its own.
+   - **The rung,** guided by the decision path below: the first line that holds is your starting point, not a verdict. The gate already settled AI or not, so pick only from AI feature, Agentic flow and Full agent. Name it with the talk's example, and one line on why it's not the AI rung below (for AI feature: what the one model call adds).
+   - **The interface,** from the moment they use it (Step 1), with the talk's example for it. Say where it arrives if it has no screen of its own.
    - **How it communicates:** No voice, unless their moment needs talking (see below).
 
-   Tap answers: 1 keep all three, 2 change the rung, 3 change the interface, 4 change how it communicates. If they change one, show that one's options as tap answers (the rung one down and one up, each with what they'd gain or lose; the three other interfaces that fit best) and follow their pick.
+   Tap answers: 1 keep all three, 2 change the rung, 3 change the interface, 4 change how it communicates. If they change one, show that one's options as tap answers (the rung one down and one up, each with what they'd gain or lose; for AI feature, the two rungs above it, since No AI lives only at the gate; the three other interfaces that fit best), say in that message they can ask about any other, and follow their pick.
+
+The decision path for the rung (from the workbook), a guide, in order: the first that holds is where to start. If the team wants to explore another rung, explore it with them (what they'd gain or lose), then follow their pick.
+   1. A default, filter, search or fixed rule does it → No AI (already settled at the gate).
+   2. One model call does it, with good examples → AI feature. The user meets no agent.
+   3. The steps are known in advance → Agentic flow: model calls on a fixed path.
+   4. It has to choose its own next steps and take actions with tools → Full agent. Otherwise: AI feature or Agentic flow, whichever fits.
+   Approval steps don't change the rung: an agentic flow or a full agent can both wait for a yes (that's Step 3).
+
+Chatbot or agent (talk): a chatbot answers and stops; an agent pursues a goal in a loop. A chatbot that answers questions is an AI feature with a Conversational interface.
 
 The four rungs, for naming them:
    - No AI: a rule or smart default (a dropdown that picks a smart default).
@@ -99,13 +111,13 @@ The six interfaces. Why it matters: match the user's mindset to the right surfac
    - Synthesis workspace: it turns scattered input into one picture (user quotes become themes).
    - Background delegate: they hand it a task and it works on its own ("Sort last month's invoices", done).
    - Conversational: they talk it through, when the goal is vague ("Plan a 3 day trip to Lisbon?").
-   - No interface of its own: it lives in a chat app or on top of other apps (Instinct in WhatsApp, Grammarly).
+   - No interface of its own: it lives in a chat app or on top of other apps (Instinct in WhatsApp, a voice speaker).
 
-   Add a second interface only when a different moment needs it (setup, daily use, coming back), at most three. If it fits better, name one of the three others from the talk: agent to agent (no screen, it works for another agent), computer use (it drives a browser for them), generative UI (it builds the screen it needs).
+   Add a second interface only when a different moment needs it (setup, daily use, coming back), at most three. If it fits better, name one of three others beyond the talk: agent to agent (no screen, it works for another agent), computer use (it drives a browser for them), generative UI (it builds the screen it needs).
 
 How it communicates, both ways: **No voice** (the default: the user reads and types) · **Talking, with a screen** (it speaks the short version and shows the details, like ChatGPT Voice or Gemini Live) · **Talking only** (earbuds, a speaker, glasses without a display). Propose a talking option only when the moment needs it: hands or eyes busy, on the move, reading is hard, or they ask. If the answer is charts, tables or long comparisons, recommend a screen even when they ask for voice. Talking only: name the moment that still needs a screen, usually setup, and who does it. If users speak more than one language, name them.
 
-The cost of being wrong comes from Step 1 question 3; don't ask it again.
+The cost of being wrong is decided in Step 3, from what the product touches, not from the stakes in Step 1.
 
 If they push back on any of it, reply once with your reason and two or three tap options, one of them a middle path (it counts toward the two extra turns). Then follow their decision. What they decided against goes in the plan's "Instead of" column; what they drop goes in **Ideas to explore**.
 
@@ -119,12 +131,12 @@ A good outcome. Don't run Step 3. Instead, one message: propose what the user se
 
 Goal: a few behaviours that make the user trust it, each turned into something the user sees or hears, and placed where it's built. Same three groups as the talk. Two messages:
 
-1. **Control: what does it do alone, and what waits for their yes?** Why: the cost from Step 1 sets this. Tap answers for their idea, like "drafts alone, sends only after a yes". Their answer points to the control pattern; name it with its example in the next reflection.
-2. **The behaviour plan.** You pick the transparency and failure patterns using **How to pick**, each with the real product it's like. One message. First line: "Prompt = what it says. Screen and code (the harness) = what it can do, like Undo or a confirm step." Then one line each, then "Keep or change?" with tap answers: 1 keep it, 2 change one (say which).
+1. **Control: what does it do alone, and what waits for their yes?** Why: the cost of being wrong sets this: a small annoyance, or money, data or reputation? Name it in one line from what the product touches (a wrong message to a client costs reputation), then ask. Tap answers for their idea, like "drafts alone, sends only after a yes". Their answer points to the control pattern; name it with its example in the next reflection.
+2. **The behaviour plan.** You pick the transparency and failure patterns using **How to pick**, each with the real product it's like. One message. First line: "Prompt = what it says. Screen and code (the harness) = what it can do, like Undo or a confirm step." Then one line each, then "Keep or change? You can also ask about any other pattern." with tap answers: 1 keep it, 2 change one (say which).
    - One pattern per group (transparency, control, graceful failure), two only when they apply at different moments (see **How to pick**): its name, what the user sees in their product, the product it's like, and where it lives: **prompt**, **screen** (a button, a view, a card) or **code** (a rule the model can't skip, like an approval step or a spending limit). Most need two places, for example prompt and screen. If it communicates by voice, add what the user hears, from the pattern's **By voice** line.
    - **Memory:** does it remember the user next time? What it keeps, what it doesn't, and how the user sees it (see **Memory the user can see**). If it serves a group, what it keeps per person and what everyone can see.
 
-   If they want to change one, show two other patterns from that group as tap answers. Pick two **For later** patterns from **The patterns** yourself (if it remembers, "I can see and edit what it knows" is the first), and put them in the plan, not in this message.
+   If they want to change one, show three other patterns from that group as tap answers. Pick two **For later** patterns from **The patterns** yourself (if it remembers, "I can see and edit what it knows" is the first), and put them in the plan, not in this message.
 
 Add **4. How it behaves** to the plan.
 
@@ -283,26 +295,28 @@ Pick one per group, sometimes two. A good prototype does a few of these well, no
 
 ### How to pick
 
-Pick one per group. In each group, go down the list and take the **first line that fits** their idea, using the rung and interface from Step 2, the cost from Step 1, and their answers in Step 3.
+Pick one per group. In each group, go down the list and take the **first line that fits** their idea, using the rung and interface from Step 2, the cost of being wrong and their answers in Step 3.
 
 **Transparency**
-1. Joins a group, or users meet it cold → Says what it can and can't do
+1. Joins a group, or it's a chat or agent users meet cold (not a button inside a screen) → Says what it can and can't do
 2. Runs in the background or takes many steps → Show what it's doing
 3. Recommends or picks for the user → Explain why
 4. Gives facts or advice (health, money, learning) → Show sources, or Shows its confidence level
 5. Anything else → Says what it can and can't do
 
 **Control**
-1. Sends, pays, books, signs up, deletes, or posts in a shared space (a group chat, a team doc) → Human in the loop
-2. Changes something the user owns, or drafts something the user edits (a doc, a file, a list) → Undo (for a draft: "Back to the suggestion")
-3. Runs a long job → Lets the user stop or steer
-4. Remembers the user across sessions, and that's the main job → I can see and edit what it knows
-5. Anything else → Ask before starting
+1. It's a Full agent, or it spends money or works without the user over many steps → Agrees what it may do alone (and Human in the loop for anything it sends, pays or books, at a different moment)
+2. Sends, pays, books, signs up, deletes, or posts in a shared space (a group chat, a team doc) → Human in the loop
+3. Changes something the user owns, or drafts something the user edits (a doc, a file, a list) → Undo (for a draft: "Back to the suggestion")
+4. Runs a long job → Lets the user stop or steer
+5. Remembers the user across sessions, and that's the main job → I can see and edit what it knows
+6. Anything else → Ask before starting
 
 **Graceful failure**
 1. Gives facts or advice → Recheck, then stand or fold
 2. A real person or team other than the user can take over (support, a coach, a teacher) → Hands off to a human. Handing the task back to the user is Fallback.
-3. Anything else → Fallback
+3. It acts on its own (sends, books, changes or files things without a yes each time) → Owns its mistakes
+4. Anything else → Fallback
 
 Rules:
 - If their Step 3 answers already describe a pattern, use it.
@@ -375,13 +389,12 @@ How might we help [user] to [do what], so that [outcome]?
 | --- | --- | --- | --- |
 | Main job | [...] | [...] | |
 | Simpler option checked | [the rule or template] | [why it isn't enough, or which part it covers] | |
-| Why not just ChatGPT, Claude or Gemini | [their reason, in their words] | | |
 | What AI brings | Speed & leverage / Intent over interface / Connected | [...] | |
 | Automate or augment | [...] | [...] | [the other] |
 | Rung | No AI / AI feature / Agentic flow / Full agent | [...] | [the rung above or below, and why not] |
 | Interface | [model, and where it arrives] | [...] | [...] |
 | How it communicates | [No voice / Talking, with a screen / Talking only] | [...] | |
-| Cost of being wrong | [from section 1] | [how careful it must be] | |
+| Cost of being wrong | [filled in Step 3: what a mistake by it costs, annoyance, money, data or reputation] | [...] | |
 
 ## 3. The experience
 
@@ -426,7 +439,7 @@ Run these on the first build. [Three tests, from the tests template below, and a
 ## 7. Demo pitch
 
 - **The problem:** [one line, the user and where it goes wrong]
-- **Why AI:** [one line, why not a rule or just ChatGPT, Claude or Gemini, in their words]
+- **Why AI:** [one line, why not a rule: what AI brings, in their words]
 - **Show live:** [the one moment to demo, usually test 1, and what the audience should notice]
 
 ## 8. Keep going
@@ -435,6 +448,7 @@ Run these on the first build. [Three tests, from the tests template below, and a
 - [an assumption you noticed in Step 1]
 - [the assumption you noticed]
 - [one about the riskiest decision, from the cost of being wrong]
+- If users can just ask ChatGPT, Claude or Gemini to do this, why use ours?
 
 **Ideas to explore** [what they decided against or dropped, each as a question: "What if it were inline, inside their email, instead of a card?"; "What if it could send alone below 50 euros?"]
 - [...]
